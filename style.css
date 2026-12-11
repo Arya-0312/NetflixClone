@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    font-family:"Poppins",sans-serif;
+}
+body{
+    background-color:black;
+}
+.main{
+    background-image: url("assests/IN-en-20260608-TRIFECTA-perspective_d70af879-e407-4aee-8615-4c82210065d5_large.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size:max(1200px, 100vw);
+    height: 100vh;
+    position:relative;
+}
+.main .box{
+    height: 100vh;
+    width:100% ;
+    opacity: 0.69;
+    background-color: black;
+    position: absolute;
+    top:0;
+    margin: 0;
+    padding: 0;
+    inset:0;
+    z-index: 1;
+}
+nav{
+    max-width:90vw;
+    justify-content: space-between;    
+    margin: 0px 17.2%;
+    display:flex;
+    align-items:center;
+    height:10%;
+    padding:15px;
+}
+nav img{
+    color:red;
+    width:23vh;
+    position:relative;
+    z-index: 10;
+    margin:1px -99px;
+}
+nav button{
+    position:relative;
+    z-index: 10;
+    padding:10px;
+    gap:10px;
+}
+.hero{
+    min-height: 75vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    color:white;
+    position:relative;
+    gap: 16px;
+    padding: 0 30px;
+    text-align: center;
+}
+.hero>:nth-child(1){
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size:25px;
+  text-align:center;
+  width:600px;
+}
+
+.hero> :nth-child(2){
+    font-weight:200px;
+    font-size:14px;
+    text-align:center;
+}
+.hero button{
+    color:white;
+    font-size: larger;
+    font-weight: bolder;
+    background-color: red;
+    height:58px;
+    border: none;
+    border-radius:6px;
+    width: 200px;
+}
+nav, .hero{
+    position:relative;
+    z-index: 10;
+}
+.separation{
+    height:70px;
+    width:100%;
+    border-top:4px solid red;
+    border-radius: 50% 50% 0 0;
+    box-shadow:0 -5px 20px red;
+    background-color: blue;
+    box-shadow:0 -8px 25px rgba(229,9,20,0);
+     background: radial-gradient(ellipse at top, #07145c 0%, #000 65%);
+}
+.btn{
+    padding: 3px 18px;
+    font-weight:400;
+    border-radius: 7px;
+    cursor:pointer;
+    color:white;
+}
+.btn-red{
+    background-color: red;
+    color:white;
+    border:1px solid red;
+    font-family:'Times New Roman', Times, serif;
+    height: 60px;
+    font-size: 28px;
+    margin:40px;
+}
+.btn-eng{
+    background-color: rgba(0,0,0,0.4);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.5);
+    height:38px;
+    padding: 6px 18px;
+    border-radius: 4px;
+}
+.btn-eng option{
+    color:black;
+    background-color: white;
+}
+.btn-so{
+    background-color: red;
+    color:white;
+}
+.trending{
+    max-width:88vw;
+    margin:40px auto 80px auto;
+    color:white;
+}
+.movie-list{
+    display:flex;
+    gap:20px;
+}
+.movie-card{
+    min-width:150px;
+    height:220px;
+    border-radius:8px;
+}
+.reason-list{
+    max-width:88vw;
+    margin:40px auto;
+    color:white;
+    display :flex;
+    gap:20px;
+}
+.reason{
+    min-width:150px;
+    width: 25%;
+    min-height: 250px;
+    border-radius: 18px;
+    padding: 40px;
+    position:relative;
+    box-shadow:
+    inset 0 1px 1px rgba(255,255,255,0.05),
+    0 0 20px rgba(90,50,255,0.15);
+    height:220px;
+    background:
+radial-gradient(circle at top left,
+rgba(29,78,216,0.35) 0%,
+transparent 45%),
+
+radial-gradient(circle at bottom right,
+rgba(236,72,153,0.30) 0%,
+transparent 45%),
+
+linear-gradient(135deg,#1b2143,#210e17);
+    border-radius:8px;
+    font-size: 15px;
+    color:white;
+}
+.reason img{
+    width: 75px;
+    position: absolute;
+    right:20px;
+    bottom: 20px;
+}
+section {
+    color:white;
+    max-width:88vw;
+    margin: auto;
+}
+.box{
+    background-color: rgb(46, 45, 45);
+    color:white;
+    margin: 60px;
+}
+.questions{
+    border:4px solid black;
+    padding:30px;
+}
+.questions span{
+    float:right;
+    font-size: 34px;
+}
+.the_end{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    margin: 60px;
+}
+.endbutton{
+    margin: 40px;
+}
+.the_end a{
+    color:grey;
+    padding: 15px;
+    font-size:smaller;
+    color:grey;
+}
+
+.call{
+    color:grey;
+    margin:80px;
+}
+.ind{
+    color:grey;
+    margin: 50px;
+    display:block;
+}
